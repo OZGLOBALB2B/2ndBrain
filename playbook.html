@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>המוח השני של OZ · פלייבוק</title>
+<meta name="claude:search" content="פלייבוק בעברית בעיצוב של מצגת רספונסיבית, שמסביר איך מפעילים מוח שני ארגוני בסוכנות שיווק B2B. מחולק לשבעה פרקים: כתיבת תוכן, בקרת מותג, קריאייטיב, ניהול לקוח, אסטרטגיה, קליטת עובדים ומוצר ללקוחות. לכל מהלך יש מטרה, טריגר, מקורות במוח, שלבים, תוצר, מאשר ומדד, ולחלק מהמהלכים פרומפט לדוגמה. רקע כחול כהה עם ירוק בהיר, כמו מצגת חברה, עם תפריט צד צף ושקוף.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Ploni;font-weight:300;font-display:swap;src:url("ploni-light.ttf") format("truetype")}
+@font-face{font-family:Ploni;font-weight:400;font-display:swap;src:url("ploni-regular.ttf") format("truetype")}
+@font-face{font-family:Ploni;font-weight:600;font-display:swap;src:url("ploni-demibold.ttf") format("truetype")}
+@font-face{font-family:Ploni;font-weight:700;font-display:swap;src:url("ploni-bold.ttf") format("truetype")}
+@font-face{font-family:Ploni;font-weight:800;font-display:swap;src:url("ploni-ultrabold.ttf") format("truetype")}
+:root{color-scheme:light dark;--navy:#0F0156;--navy2:#160180;--green:#82D529;--lav:#A796FE;--lilac:#DCD5FF;--mag:#DD0069;--ink:light-dark(#0F0156,#ECE9FF);--sub:light-dark(#4A4761,#B9B3DA);--bg:light-dark(#fff,#0A0140);--card:light-dark(#F4F2FF,#160A5C);--line:light-dark(#DCD5FF,#2C1F86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:0;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Ploni,"Heebo",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.1}a{color:inherit}ol,ul{margin:0;padding:0;list-style:none}
+.in{width:min(1240px,100%);margin:0 auto;padding:0 clamp(18px,4vw,56px);position:relative}@media(min-width:861px){.in{padding-inline-end:max(clamp(18px,4vw,56px),104px)}}
+.slide{position:relative;min-height:100svh;display:flex;align-items:center;padding:72px 0;overflow:hidden;border-bottom:1px solid var(--line)}
+.dark{background:var(--navy);color:#fff;border-color:var(--navy2)}
+.pn{position:absolute;bottom:22px;inset-inline-end:clamp(18px,4vw,56px);font:12px Ploni,sans-serif;color:var(--lav);padding-bottom:4px;border-bottom:2px solid var(--green)}
+
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}.ill{width:100%;height:auto;display:block}@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.ill{max-width:440px;margin:8px auto 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.backdeck{position:fixed;z-index:10;top:16px;inset-inline-start:16px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:rgba(15,1,86,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--green);color:var(--green);font:600 14px/1 "Ploni ML",Ploni,sans-serif;text-decoration:none;transition:background .2s,color .2s}.backdeck:hover{background:var(--green);color:var(--navy)}
+.backend{display:inline-flex;margin-top:28px;padding:14px 24px;border-radius:999px;background:var(--green);color:var(--navy);font-weight:600;text-decoration:none}
+</style></head><body>
+
+<style>
+.side{position:fixed;z-index:9;inset-inline-end:18px;top:50%;transform:translateY(-50%);background:rgba(15,1,86,.55);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border:1px solid rgba(220,213,255,.28);border-radius:18px;padding:14px 10px;color:#fff;box-shadow:0 10px 40px rgba(15,1,86,.25);display:grid;gap:10px;justify-items:center;transition:padding .25s}
+.logo{height:18px;width:auto}.side nav{display:grid;gap:2px;position:relative}
+.side a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#D8D2FF;font-size:14px;padding:7px 8px;border-radius:10px;white-space:nowrap}
+.side a b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:600 12px Ploni,sans-serif;border:1px solid rgba(220,213,255,.35);flex:none}
+.side a span{max-width:0;overflow:hidden;opacity:0;transition:max-width .25s,opacity .2s}
+.side:hover a span,.side:focus-within a span{max-width:190px;opacity:1}
+.side a:hover{background:rgba(255,255,255,.08)}.side a.on b{background:var(--green);border-color:var(--green);color:var(--navy)}.side a.on{color:#fff}
+.side a:focus-visible,button:focus-visible,.toc a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.track{width:3px;height:64px;background:rgba(220,213,255,.2);border-radius:3px;overflow:hidden}.prog{width:100%;height:0;background:var(--green)}
+.tog{display:none}
+@media(max-width:860px){.side{top:auto;bottom:16px;transform:none;inset-inline-end:16px;padding:8px}.side nav,.track{display:none}.side.open nav{display:grid}.side.open a span{max-width:190px;opacity:1}
+.tog{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--green);color:var(--navy);font:600 13px Heebo,sans-serif;cursor:pointer}.side .logo{display:none}.side.open .logo{display:block}}
+</style>
+<a class="backdeck" href="index.html">→ חזרה למצגת המוח השני</a>
+<aside class="side" id="side" aria-label="ניווט בפרקים"><svg viewBox="0 0 74 40" class="logo" aria-label="OZ"><path d="M0 0h13v6H7v28h6v6H0zM31 0h-13v6h6v28h-6v6h13z" fill="#82D529"/><path d="M40 0h32v6L50 34h22v6H38v-6L60 6H40z" fill="#82D529"/></svg><nav><a href="#top"><b>·</b><span>פתיחה</span></a><a href="#base"><b>✓</b><span>הבסיס</span></a><a href="#ch1"><b>1</b><span>כתיבת תוכן</span></a><a href="#ch2"><b>2</b><span>בקרת מותג ואיכות</span></a><a href="#ch3"><b>3</b><span>קריאייטיב ועיצוב</span></a><a href="#ch4"><b>4</b><span>ניהול לקוח</span></a><a href="#ch5"><b>5</b><span>אסטרטגיה</span></a><a href="#ch6"><b>6</b><span>קליטה וידע פנימי</span></a><a href="#ch7"><b>7</b><span>מוצר ללקוחות</span></a><a href="#start"><b>→</b><span>מתחילים</span></a></nav><div class="track"><div class="prog" id="prog"></div></div><button type="button" class="tog" id="tog" aria-expanded="false">פרקים</button></aside>
+
+<style>
+.cbg{position:absolute;inset:0;background:linear-gradient(270deg,rgba(13,3,73,1) 0%,rgba(13,3,73,.9) 30%,rgba(13,3,73,.2) 58%,rgba(13,3,73,0) 100%),url("cover-brain.webp") -19vw center/auto 100% no-repeat,#0D0349}
+.cover .in{position:relative;z-index:1}
+@media(max-width:860px){.cbg{background:linear-gradient(180deg,rgba(15,1,86,.35) 0%,rgba(15,1,86,.88) 55%,rgba(15,1,86,.97) 100%),url("cover-brain-sm.webp") 30% top/cover no-repeat}}
+.cover h1{font:800 clamp(48px,9vw,128px)/.95 Ploni,Heebo,sans-serif;color:var(--green);letter-spacing:-.01em}
+.cover .kick{font:600 clamp(16px,2vw,22px)/1.3 Ploni,Heebo,sans-serif;color:var(--lilac);margin-bottom:18px}
+.cover .lede{font-size:clamp(18px,2.1vw,24px);max-width:34ch;margin:22px 0 34px;color:#fff;font-weight:300}
+.stats{display:flex;flex-wrap:wrap;gap:12px}.stats li{border:1px solid var(--lav);padding:12px 18px;min-width:120px}.stats b{display:block;font:800 34px/1 Ploni,sans-serif;color:var(--green)}.stats span{font-size:14px;color:var(--lilac)}
+</style>
+<section class="slide cover dark" id="top"><div class="cbg" aria-hidden="true"></div>
+<div class="in"><div><p class="kick">OZ Global B2B · פלייבוק הפעלה</p><h1>המוח השני<br>עובד בשבילנו</h1>
+<p class="lede">איך מניעים כל מהלך: מתי מפעילים, מה שולפים מהמוח, מי מאשר ואיך יודעים שזה עובד.</p>
+<ul class="stats"><li><b>7</b><span>פרקים</span></li><li><b>26</b><span>מהלכים</span></li><li><b>1</b><span>לולאה קבועה לכולם</span></li></ul></div></div><span class="pn">01</span></section>
+
+<style>
+.base h2,.loopS h2,.start h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:10px}.base .lede,.loopS .lede,.start .lede{color:var(--sub);max-width:60ch;margin:0 0 30px;font-size:18px}
+.anat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.anat li{background:var(--card);border:1px solid var(--line);padding:18px;display:grid;gap:4px}.anat b{font-size:17px}.anat span{color:var(--sub);font-size:15px}
+.anat li:nth-child(-n+5) b::before{content:"";display:inline-block;width:8px;height:8px;background:var(--green);margin-inline-end:8px;vertical-align:middle}
+.legend{font-size:14px;color:var(--sub);margin-top:14px}.legend i{display:inline-block;width:8px;height:8px;background:var(--green);margin-inline-end:6px}
+</style>
+<section class="slide base" id="base"><div class="in"><h2>מה חייב להיות בכל דף לקוח</h2>
+<p class="lede">כל המהלכים בפלייבוק שואבים מאותם עשרה סעיפים. כדאי למלא אותם לפני שמפעילים סוכנים, ולשמור על מבנה זהה בכל הלקוחות.</p>
+<ul class="anat"><li><b>מהות ומיצוב</b><span>מי הלקוח, מה הוא מבטיח, במה הוא שונה</span></li><li><b>קהלים</b><span>מי קונה, מי משפיע, מה כואב להם</span></li><li><b>טון דיבור</b><span>תכונות ודוגמאות לכל קהל ושפה</span></li><li><b>מילון מונחים</b><span>עברית ואנגלית, ומה לא מתרגמים</span></li><li><b>אומרים / לא אומרים</b><span>מסרים, מילים וטענות מותרים ואסורים</span></li><li><b>שפה ויזואלית</b><span>צבעים, פונטים, נכסים ופרומפט בסיס</span></li><li><b>יומן החלטות ופידבק</b><span>מה הוחלט, מה נפסל ולמה</span></li><li><b>ארכיון תוצרים</b><span>מה עשינו, מתי, ומה עבד</span></li><li><b>אנשי קשר</b><span>מי מאשר מה, וסגנון העבודה</span></li><li><b>מתחרים</b><span>רשימה מאושרת וממצאים עם תאריך</span></li></ul><p class="legend"><i></i>חמשת הסעיפים שבלעדיהם כתיבת תוכן ובדיקת מותג לא עובדות</p></div><span class="pn">02</span></section>
+
+<style>
+.loop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:s}
+.loop li{border:1px solid var(--lav);padding:22px 18px;position:relative;counter-increment:s;background:var(--navy)}
+.loop li::before{content:counter(s);font:300 46px/1 Ploni,sans-serif;color:var(--lav);display:block;margin-bottom:14px}
+.loop b{display:block;color:var(--green);font-size:20px;margin-bottom:6px}.loop span{font-size:15px;color:var(--lilac)}
+.loop li:last-child{border-color:var(--green)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px 28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--navy2)}
+.rules b{display:block;color:#fff;font-size:17px}.rules span{color:var(--lilac);font-size:15px}
+.loopS .lede{color:var(--lilac)}.loopS h3{color:var(--green);font-size:20px;margin:0 0 4px}
+@media(max-width:860px){.loop{grid-template-columns:minmax(0,1fr)}.loop li{display:grid;grid-template-columns:auto 1fr;gap:0 16px}.loop li::before{grid-row:span 2;margin:0}}
+</style>
+<section class="slide loopS dark" id="loop"><div class="in"><h2>לולאה אחת לכל מהלך</h2>
+<p class="lede">כל מהלך בפלייבוק עובר את אותם חמישה שלבים. השלב האחרון הוא מה שגורם למוח להשתפר עם הזמן.</p>
+<ol class="loop"><li><b>בריף</b><span>שתי שורות: מה, למי, למה</span></li><li><b>שליפה</b><span>הסוכן קורא את דף הלקוח</span></li><li><b>טיוטה</b><span>תוצר ראשון, בלי השלמות מהדמיון</span></li><li><b>בקרה אנושית</b><span>אדם מאשר לפני שזה יוצא</span></li><li><b>חזרה למוח</b><span>התוצר והפידבק נשמרים</span></li></ol>
+<h3 style="margin-top:44px">חמשת הכללים</h3><ul class="rules"><li><b>אין המצאה</b><span>חסר מידע? מסמנים [חסר במוח] ולא משלימים.</span></li><li><b>אדם מאשר</b><span>שום דבר לא יוצא ללקוח בלי עין אנושית.</span></li><li><b>כל תוצר חוזר למוח</b><span>מה שאושר ומה שנפסל נשמר.</span></li><li><b>לא חוזים ולא מידע רגיש</b><span>המוח מחזיק אסטרטגיה, מהות ומותג.</span></li><li><b>לכל סעיף בעלים ותאריך</b><span>כדי שיהיה ברור מה עדכני.</span></li></ul></div><span class="pn">03</span></section>
+
+<style>
+.chaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.chaps a{display:grid;grid-template-columns:auto 1fr;gap:0 16px;align-items:center;text-decoration:none;border:1px solid var(--line);padding:18px 20px;background:var(--card);font-size:19px;font-weight:600;transition:border-color .2s}
+.chaps a:hover{border-color:var(--green)}.chaps span{grid-row:span 2;font:300 44px/1 Ploni,sans-serif;color:var(--lav)}.chaps small{font-weight:400;font-size:14px;color:var(--sub)}
+</style>
+<section class="slide" id="map"><div class="in"><h2 style="font-size:clamp(32px,4.6vw,52px);margin-bottom:10px">שבעה פרקים</h2>
+<p style="color:var(--sub);margin:0 0 30px;font-size:18px">הצעות מחיר לא נכללות בשלב הזה. בכל פרק: מטרה, טריגר, מקורות במוח, שלבים, תוצר, מי מאשר ומדד.</p>
+<ul class="chaps"><li><a href="#ch1"><span>1</span>כתיבת תוכן<small>6 מהלכים</small></a></li><li><a href="#ch2"><span>2</span>בקרת מותג ואיכות<small>3 מהלכים</small></a></li><li><a href="#ch3"><span>3</span>קריאייטיב ועיצוב<small>4 מהלכים</small></a></li><li><a href="#ch4"><span>4</span>ניהול לקוח<small>4 מהלכים</small></a></li><li><a href="#ch5"><span>5</span>אסטרטגיה<small>3 מהלכים</small></a></li><li><a href="#ch6"><span>6</span>קליטה וידע פנימי<small>5 מהלכים</small></a></li><li><a href="#ch7"><span>7</span>מוצר ללקוחות<small>1 מהלכים</small></a></li></ul></div><span class="pn">04</span></section>
+
+<style>
+.chbg{background:linear-gradient(270deg,rgba(15,1,86,1) 0%,rgba(15,1,86,.92) 38%,rgba(15,1,86,.2) 64%,rgba(15,1,86,0) 100%),var(--bg) var(--bx) center/auto 100% no-repeat,#0F0156}
+.chap .in{position:relative;z-index:1}
+@media(max-width:860px){.chbg{background:linear-gradient(180deg,rgba(15,1,86,.1) 0%,rgba(15,1,86,.75) 50%,rgba(15,1,86,.97) 100%),var(--bgs) 40% top/cover no-repeat,#0F0156}}
+.chap{background:var(--navy);color:#fff;border-color:var(--navy2)}.chap .num{font:800 clamp(72px,11vw,150px)/.8 Ploni,sans-serif;color:var(--lav);display:block;margin-bottom:18px}
+.chap h2{font:800 clamp(44px,7vw,92px)/1 Ploni,Heebo,sans-serif;color:var(--green)}.chap .lede{font-size:clamp(18px,2vw,24px);font-weight:300;margin:14px 0 30px;color:#fff}
+.toc{display:flex;flex-wrap:wrap;gap:8px}.toc a{display:block;text-decoration:none;border:1px solid var(--lav);background:rgba(15,1,86,.72);backdrop-filter:blur(6px);padding:8px 14px;font-size:15px;color:var(--lilac)}.toc a:hover{background:var(--green);border-color:var(--green);color:var(--navy)}
+.play .in{display:grid;gap:26px}.ptop{display:flex;align-items:center;gap:12px;color:var(--sub);font-size:14px}
+.brk{width:14px;height:20px;border:3px solid var(--green);border-inline:3px solid var(--green);border-block:0;position:relative}.brk::before,.brk::after{content:"";position:absolute;inset-inline:-3px;height:3px;background:var(--green)}.brk::before{top:0}.brk::after{bottom:0}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.play h3{font-size:clamp(32px,4.4vw,52px);line-height:1.05}.goal{font-size:clamp(17px,1.7vw,20px);color:var(--sub);margin:14px 0 26px;max-width:46ch}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 26px}
+.meta div{background:var(--bg);padding:12px 14px}.meta dt{font-size:13px;color:var(--sub)}.meta dd{margin:2px 0 0;font-weight:600;font-size:15.5px}
+.play h4{font-size:15px;color:var(--sub);font-weight:400;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips li{background:var(--lilac);color:var(--navy);padding:6px 12px;font-size:14.5px}
+:root[data-theme=dark] .chips li{background:#2C1F86;color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips li{background:#2C1F86;color:#fff}}
+.steps{counter-reset:s;display:grid;gap:0}.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:32px;height:32px;display:grid;place-items:center;background:var(--navy);color:var(--green);font:600 15px Ploni,sans-serif}
+.prompt{margin-top:22px;background:var(--navy);color:#fff;padding:18px 20px}.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;color:var(--green);font-size:14px;font-weight:600}
+.prompt p{margin:0;font-size:15px;color:var(--lilac)}.cp{font:inherit;font-size:13px;background:transparent;color:#fff;border:1px solid var(--lav);padding:8px 14px;min-height:36px;cursor:pointer}.cp:hover{background:var(--green);color:var(--navy);border-color:var(--green)}
+@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}.slide{min-height:auto;padding:64px 0 56px}.cover,.chap{min-height:88svh}}
+@media(max-width:480px){.meta{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="slide chap" id="ch1" data-ch="1"><div class="cbg chbg" style="--bg:url(ch1.webp);--bgs:url(ch1-sm.webp);--bx:-34vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">1</span><h2>כתיבת תוכן</h2><p class="lede">כותבים בקול של הלקוח, לא בקול של ה-AI</p><ol class="toc"><li><a href="#p1-1">פוסטים ללינקדאין</a></li><li><a href="#p1-2">ניוזלטרים ומיילים</a></li><li><a href="#p1-3">קופי לאתרים ו-SEO</a></li><li><a href="#p1-4">תסריטים לסרטונים</a></li><li><a href="#p1-5">תרגום ולוקליזציה</a></li><li><a href="#p1-6">לוח תוכן חודשי</a></li></ol></div></div></section><section class="slide play" id="p1-1" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>פוסטים ללינקדאין</h3><p class="goal">טיוטת פוסט בטון, במונחים ובמסרים של הלקוח, מבריף של שתי שורות.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>לפי לוח התוכן החודשי, או כשהלקוח שולח נושא או אירוע</dd></div><div><dt>תוצר</dt><dd>3 טיוטות + הצעה לוויז&#x27;ואל</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>מספר סבבי תיקון מול הלקוח</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>טון דיבור ודוגמאות</li><li>קהלים</li><li>מילון מונחים</li><li>אומרים / לא אומרים</li><li>פוסטים שעבדו</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>בריף קצר: נושא, קהל, מטרה (מודעות, לידים, גיוס) ו-CTA.</li><li>הסוכן קורא את דף הלקוח וכותב 3 גרסאות בזוויות שונות.</li><li>קופירייטר/ית בוחר/ת גרסה ומלטש/ת.</li><li>בדיקת מותג לפני שליחה (פרק 2).</li><li>אחרי אישור: הפוסט הסופי ותגובת הקהל נשמרים ב״פוסטים שעבדו״.</li></ol><div class="prompt"><div class="ph"><span>פרומפט לדוגמה</span><button type="button" class="cp">העתקה</button></div><p>קרא את דף הלקוח [שם הלקוח] במוח השני. כתוב 3 גרסאות לפוסט לינקדאין על [נושא] לקהל [קהל], כל אחת בזווית אחרת. השתמש רק במונחים ובטענות שמופיעים בדף. אם חסר מידע, סמן [חסר במוח] ואל תשלים בעצמך.</p></div></div></div></div></section><section class="slide play" id="p1-2" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>ניוזלטרים ומיילים</h3><p class="goal">מייל או ניוזלטר חוזר שנשאר עקבי מגיליון לגיליון, כמו CRM Bites.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>מחזור קבוע (חודשי או רבעוני), או קמפיין</dd></div><div><dt>תוצר</dt><dd>טקסט מלא + 2 שורות נושא</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>אחוזי פתיחה והקלקה לאורך זמן</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>שלד הגיליון</li><li>טון דיבור</li><li>גיליונות קודמים</li><li>קהלי יעד</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מגדירים פעם אחת ״שלד גיליון״ בדף הלקוח: מקטעים, אורכים, CTA קבוע.</li><li>לכל גיליון: רשימת נושאים מהלקוח או ממנהל/ת הלקוח.</li><li>הסוכן כותב לפי השלד, כולל שתי גרסאות לשורת נושא ול-preheader.</li><li>בדיקת מותג ובדיקת קישורים.</li><li>הגיליון ונתוני הפתיחה וההקלקה נשמרים במוח.</li></ol></div></div></div></section><section class="slide play" id="p1-3" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>קופי לאתרים ו-SEO</h3><p class="goal">עמודי מוצר, תעשייה ו-About שנכתבים מתוך המיצוב, עם מילות מפתח שמתאימות למונחים של הלקוח.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בשלב מפת האתר, לפני העיצוב בפיגמה</dd></div><div><dt>תוצר</dt><dd>מסמך קופי לכל עמוד + מטא</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח והלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>עמודים שאושרו בסבב אחד</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מיצוב והבטחת מותג</li><li>קהלים וכאבים</li><li>מוצרים ושירותים</li><li>מילון מונחים</li><li>מילות מפתח מאושרות</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>לכל עמוד מגדירים מטרה, קהל ופעולה רצויה.</li><li>הסוכן מציע היררכיית כותרות וטקסט לפי מבנה העמוד בפיגמה.</li><li>מתאימים את אורכי הטקסט לעיצוב.</li><li>בדיקת SEO: כותרת, מטא, H1 ו-H2.</li><li>הטקסט המאושר נשמר במוח כמקור לתוכן עתידי.</li></ol></div></div></div></section><section class="slide play" id="p1-4" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.4</span></header>
+<div class="pgrid"><div class="pmain"><h3>תסריטים לסרטונים</h3><p class="goal">תסריט וחלוקה לפריימים לסיכומי שנה, אירועים וברכות, שמתחילים מהמסרים של הלקוח.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בפתיחת פרויקט וידאו</dd></div><div><dt>תוצר</dt><dd>תסריט + טבלת פריימים</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת קריאייטיב</dd></div><div><dt>מדד הצלחה</dt><dd>סבבי תיקון לתסריט</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מסרים מרכזיים</li><li>נתונים מאושרים</li><li>טון דיבור</li><li>סרטונים קודמים ללקוח</li><li>שפה ויזואלית</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>בריף: מטרה, אורך, פלטפורמה, יחס מסך.</li><li>הסוכן מציע 2 קונספטים עם חלוקה לפריימים וטקסט על המסך.</li><li>בוחרים קונספט ומאמתים כל נתון מול מקור מהלקוח.</li><li>מעבירים לאנימציה או לכלי AI (פרק 3).</li><li>הקונספט והתוצר נשמרים בארכיון.</li></ol></div></div></div></section><section class="slide play" id="p1-5" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.5</span></header>
+<div class="pgrid"><div class="pmain"><h3>תרגום ולוקליזציה</h3><p class="goal">עברית ⇄ אנגלית לפי מילון הלקוח, לא תרגום מילולי.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>כל תוכן דו-לשוני</dd></div><div><dt>תוצר</dt><dd>טקסט מתורגם + רשימת מונחים חדשים</dd></div><div><dt>מי מאשר/ת</dt><dd>דובר/ת שפת היעד בצוות</dd></div><div><dt>מדד הצלחה</dt><dd>טעויות מונחים שהלקוח מצא</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מילון מונחים דו-לשוני</li><li>מונחים שלא מתרגמים</li><li>טון בכל שפה</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מתרגם לפי המילון.</li><li>מונחים שלא נמצאו במילון מסומנים, ולא מתורגמים בניחוש.</li><li>דובר/ת שפת אם עובר/ת על הטקסט.</li><li>מונחים חדשים שאושרו נכנסים למילון.</li></ol></div></div></div></section><section class="slide play" id="p1-6" data-ch="1">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">כתיבת תוכן · 1.6</span></header>
+<div class="pgrid"><div class="pmain"><h3>לוח תוכן חודשי</h3><p class="goal">לוח לכל לקוח שנבנה מהאסטרטגיה, מהעונתיות ומהאירועים שלו.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>שבוע לפני תחילת החודש</dd></div><div><dt>תוצר</dt><dd>לוח חודשי</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>אחוז פריטים שיצאו בזמן</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מטרות שנתיות</li><li>תערוכות ואירועים</li><li>חגים ומועדים</li><li>נושאים שכבר פורסמו</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מציע לוח: תאריך, ערוץ, נושא, מטרה, פורמט.</li><li>בודקים שאין חזרה על נושאים מהחודשיים האחרונים.</li><li>מנהל/ת הלקוח מאשר/ת ושולח/ת ללקוח.</li><li>הלוח המאושר נשמר ומזין את הפוסטים והניוזלטרים.</li></ol></div></div></div></section><section class="slide chap" id="ch2" data-ch="2"><div class="cbg chbg" style="--bg:url(ch2.webp);--bgs:url(ch2-sm.webp);--bx:-34vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">2</span><h2>בקרת מותג ואיכות</h2><p class="lede">שום דבר לא יוצא ללקוח בלי לעבור את המוח</p><ol class="toc"><li><a href="#p2-1">בדיקת מותג לפני יציאה</a></li><li><a href="#p2-2">מה הלקוח כבר פסל</a></li><li><a href="#p2-3">צ&#x27;קליסט QA לפני מסירה</a></li></ol></div></div></section><section class="slide play" id="p2-1" data-ch="2">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">בקרת מותג ואיכות · 2.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>בדיקת מותג לפני יציאה</h3><p class="goal">בדיקה של כל טיוטה מול דף המותג: טון, מונחים, מסרים אסורים, צבעים ופונטים.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>לפני כל שליחה ללקוח</dd></div><div><dt>תוצר</dt><dd>טבלת חריגות עם הצעות תיקון</dd></div><div><dt>מי מאשר/ת</dt><dd>היוצר/ת של התוצר</dd></div><div><dt>מדד הצלחה</dt><dd>חריגות שהלקוח מצא אחרי הבדיקה</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>אומרים / לא אומרים</li><li>מילון מונחים</li><li>טון דיבור</li><li>צבעים ופונטים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מדביקים את הטקסט או צילום מסך של העיצוב.</li><li>הסוכן מחזיר טבלה: מה תקין, מה חורג והצעה לתיקון, עם הפניה לסעיף במוח.</li><li>היוצר/ת מתקן/ת.</li><li>חריגה שחוזרת: מעדכנים את המוח או את התבנית.</li></ol><div class="prompt"><div class="ph"><span>פרומפט לדוגמה</span><button type="button" class="cp">העתקה</button></div><p>בדוק את הטקסט המצורף מול דף המותג של [שם הלקוח]. החזר טבלה: ציטוט מהטקסט, הכלל שנפגע (עם הפניה לסעיף במוח), הצעת תיקון. אל תשנה טענות עובדתיות.</p></div></div></div></div></section><section class="slide play" id="p2-2" data-ch="2">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">בקרת מותג ואיכות · 2.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>מה הלקוח כבר פסל</h3><p class="goal">זיכרון של כל ההערות והדחיות, כדי לא לחזור על אותה טעות.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>אחרי כל סבב פידבק, ובפתיחת כל פרויקט חדש</dd></div><div><dt>תוצר</dt><dd>יומן פידבק + כללים</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>הערות שהלקוח חוזר עליהן</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>יומן פידבק לפי פרויקט ותאריך</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>כל פידבק נרשם: מה הוצג, מה נפסל ולמה, במילים של הלקוח.</li><li>הסוכן ממיין לכללים: ״לא משתמשים ב...״, ״תמיד...״.</li><li>כלל שחזר פעמיים עובר ל״אומרים / לא אומרים״.</li><li>בפתיחת פרויקט הסוכן מציג את הכללים הרלוונטיים לסוג התוצר.</li></ol></div></div></div></section><section class="slide play" id="p2-3" data-ch="2">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">בקרת מותג ואיכות · 2.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>צ&#x27;קליסט QA לפני מסירה</h3><p class="goal">צ&#x27;קליסט קבוע לכל סוג תוצר: אתר, חתימת מייל, סרטון, מצגת, פוסט.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>לפני מסירה סופית</dd></div><div><dt>תוצר</dt><dd>צ&#x27;קליסט מאושר</dd></div><div><dt>מי מאשר/ת</dt><dd>ראש הצוות</dd></div><div><dt>מדד הצלחה</dt><dd>תקלות שהתגלו אחרי מסירה</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>צ&#x27;קליסטים לפי סוג תוצר</li><li>דרישות טכניות של הלקוח</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>צ&#x27;קליסט אחד לכל סוג תוצר, בתיקיית הנהלים.</li><li>הסוכן עובר על התוצר ומסמן מה דורש בדיקה ידנית.</li><li>בעל/ת התוצר מאשר/ת כל סעיף.</li><li>תקלה שחמקה הופכת לסעיף חדש בצ&#x27;קליסט.</li></ol></div></div></div></section><section class="slide chap" id="ch3" data-ch="3"><div class="cbg chbg" style="--bg:url(ch3.webp);--bgs:url(ch3-sm.webp);--bx:-6vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">3</span><h2>קריאייטיב ועיצוב</h2><p class="lede">מתחילים מהידע, לא מדף ריק</p><ol class="toc"><li><a href="#p3-1">בריפים למעצבים</a></li><li><a href="#p3-2">פרומפטים לכלי AI</a></li><li><a href="#p3-3">רעיונאות לקמפיינים</a></li><li><a href="#p3-4">ארכיון ופרויקטים חוזרים</a></li></ol></div></div></section><section class="slide play" id="p3-1" data-ch="3">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קריאייטיב ועיצוב · 3.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>בריפים למעצבים</h3><p class="goal">בריף מלא שנכתב מתוך הידע על הלקוח, כך שהמעצב/ת לא אוסף/ת מידע בעצמו/ה.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בפתיחת כל משימת עיצוב</dd></div><div><dt>תוצר</dt><dd>בריף בתבנית OZ</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>שאלות הבהרה אחרי הבריף</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>שפה ויזואלית</li><li>נכסי מותג</li><li>קהל</li><li>תוצרים קודמים</li><li>מה נפסל</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מנהל/ת הלקוח כותב/ת שלוש שורות: מה, למה, עד מתי.</li><li>הסוכן מרחיב לבריף מלא בתבנית הקבועה.</li><li>המעצב/ת עובר/ת על הבריף ושואל/ת את מה שחסר.</li><li>הבריף נשמר יחד עם התוצר.</li></ol></div></div></div></section><section class="slide play" id="p3-2" data-ch="3">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קריאייטיב ועיצוב · 3.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>פרומפטים לכלי AI</h3><p class="goal">ספריית פרומפטים לכל לקוח, ל-Magnific ולכלים דומים, ששומרת על השפה הוויזואלית שלו.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בכל יצירת תמונה, וידאו או אנימציה</dd></div><div><dt>תוצר</dt><dd>פרומפט מוכן להדבקה</dd></div><div><dt>מי מאשר/ת</dt><dd>המעצב/ת האחראי/ת</dd></div><div><dt>מדד הצלחה</dt><dd>מספר הרצות עד תוצאה מאושרת</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>פרומפט בסיס</li><li>פרומפטים שעבדו</li><li>רפרנסים</li><li>מה להימנע ממנו</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>בדף הלקוח מגדירים ״פרומפט בסיס״: סגנון, תאורה, צבע ומה להימנע ממנו.</li><li>הסוכן מרכיב פרומפט: הבסיס ועוד המשימה.</li><li>תוצאה טובה נשמרת יחד עם הפרומפט המדויק.</li><li>פעם ברבעון מעדכנים את פרומפט הבסיס לפי מה שעבד.</li></ol><div class="prompt"><div class="ph"><span>פרומפט לדוגמה</span><button type="button" class="cp">העתקה</button></div><p>הרכב פרומפט ל-[כלי] עבור [שם הלקוח]: התחל בפרומפט הבסיס מדף הלקוח, הוסף את המשימה [תיאור], וסיים ברשימת ״להימנע״ מהדף. החזר את הפרומפט באנגלית, בפסקה אחת.</p></div></div></div></div></section><section class="slide play" id="p3-3" data-ch="3">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קריאייטיב ועיצוב · 3.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>רעיונאות לקמפיינים</h3><p class="goal">כיווני קמפיין שנשענים על המהות, הקהלים והמטרות של הלקוח.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>לפני פגישת קריאייטיב, או כשהלקוח מבקש</dd></div><div><dt>תוצר</dt><dd>מסמך כיוונים</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת קריאייטיב</dd></div><div><dt>מדד הצלחה</dt><dd>כיוונים שהוצגו ללקוח</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מהות והבטחת מותג</li><li>קהלים</li><li>קמפיינים קודמים</li><li>מתחרים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מגדירים את האתגר בשורה אחת.</li><li>הסוכן מציע 6 עד 8 כיוונים, לכל אחד נימוק מתוך המוח.</li><li>הצוות מסנן ל-2 או 3 ומפתח אותם.</li><li>כיוונים שנפסלו נשמרים עם הסיבה.</li></ol></div></div></div></section><section class="slide play" id="p3-4" data-ch="3">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קריאייטיב ועיצוב · 3.4</span></header>
+<div class="pgrid"><div class="pmain"><h3>ארכיון ופרויקטים חוזרים</h3><p class="goal">״מה עשינו בשנה שעברה״: ברכות חג, סיכומי שנה ותוצרים דומים.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בפתיחת פרויקט שחוזר כל שנה</dd></div><div><dt>תוצר</dt><dd>עמוד ארכיון + תזכורת מראש</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>זמן מפתיחה עד קונספט</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>ארכיון לפי לקוח, סוג ושנה</li><li>פידבק על הגרסה הקודמת</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>בסיום כל פרויקט: קישור, תמונה, תיאור קצר, מה עבד ומה לא.</li><li>בפתיחת פרויקט חוזר הסוכן מציג את הגרסה הקודמת והפידבק עליה.</li><li>מחליטים אם ממשיכים את הקו או משנים כיוון.</li><li>לוח מועדים שנתי עם תזכורת חודש לפני.</li></ol></div></div></div></section><section class="slide chap" id="ch4" data-ch="4"><div class="cbg chbg" style="--bg:url(ch4.webp);--bgs:url(ch4-sm.webp);--bx:-22vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">4</span><h2>ניהול לקוח</h2><p class="lede">כל אחד בצוות יודע איפה הלקוח עומד</p><ol class="toc"><li><a href="#p4-1">הכנה לפגישה</a></li><li><a href="#p4-2">סיכום פגישה שמעדכן את המוח</a></li><li><a href="#p4-3">העברת לקוח</a></li><li><a href="#p4-4">זיהוי הזדמנויות</a></li></ol></div></div></section><section class="slide play" id="p4-1" data-ch="4">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">ניהול לקוח · 4.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>הכנה לפגישה</h3><p class="goal">עמוד אחד לפני כל פגישה: מה פתוח, מה הוחלט, מה רגיש ומה רוצים להשיג.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>יום לפני הפגישה</dd></div><div><dt>תוצר</dt><dd>עמוד הכנה</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>פגישות שהתחילו עם עמוד הכנה</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>החלטות אחרונות</li><li>פרויקטים פתוחים</li><li>יומן פידבק</li><li>אנשי קשר</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מרכיב את עמוד ההכנה.</li><li>מנהל/ת הלקוח מוסיף/ה מטרה לפגישה.</li><li>העמוד נשלח למשתתפים מ-OZ.</li></ol><div class="prompt"><div class="ph"><span>פרומפט לדוגמה</span><button type="button" class="cp">העתקה</button></div><p>הכן עמוד הכנה לפגישה עם [שם הלקוח] בתאריך [תאריך]: 3 ההחלטות האחרונות, פרויקטים פתוחים וסטטוס, הפידבק האחרון ונקודות רגישות. השתמש רק במה שיש במוח, וציין תאריך עדכון לכל סעיף.</p></div></div></div></div></section><section class="slide play" id="p4-2" data-ch="4">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">ניהול לקוח · 4.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>סיכום פגישה שמעדכן את המוח</h3><p class="goal">החלטות, משימות ופידבק מהפגישה נכנסים לדף הלקוח.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>עד שעתיים אחרי הפגישה</dd></div><div><dt>תוצר</dt><dd>סיכום + עדכון דף הלקוח</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>אחוז הפגישות שתועדו</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>תמליל או הערות מהפגישה</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מעלים תמליל או הערות.</li><li>הסוכן מפריד: החלטות, משימות (בעלים ותאריך), פידבק, מידע חדש על הלקוח.</li><li>מנהל/ת הלקוח מאשר/ת.</li><li>כל חלק נכנס למקום שלו במוח, והמשימות עוברות לכלי המשימות.</li></ol></div></div></div></section><section class="slide play" id="p4-3" data-ch="4">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">ניהול לקוח · 4.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>העברת לקוח</h3><p class="goal">מסמך שמאפשר למישהו חדש לעבוד על הלקוח מהיום הראשון.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>החלפת מנהל/ת לקוח, או הצטרפות של פרילנסר</dd></div><div><dt>תוצר</dt><dd>מסמך העברה</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח היוצא/ת</dd></div><div><dt>מדד הצלחה</dt><dd>שאלות בשבועיים הראשונים</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>כל דף הלקוח</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מפיק תקציר: מי הלקוח, אנשי קשר וסגנון עבודה, פרויקטים פתוחים, כללי מותג ומה נפסל.</li><li>שיחת חפיפה של חצי שעה על בסיס התקציר.</li><li>מה שחסר בתקציר מתווסף למוח.</li></ol></div></div></div></section><section class="slide play" id="p4-4" data-ch="4">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">ניהול לקוח · 4.4</span></header>
+<div class="pgrid"><div class="pmain"><h3>זיהוי הזדמנויות</h3><p class="goal">מה עשינו ללקוחות דומים ועוד לא הצענו ללקוח הזה.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>פעם ברבעון לכל לקוח</dd></div><div><dt>תוצר</dt><dd>רשימת הזדמנויות</dd></div><div><dt>מי מאשר/ת</dt><dd>הנהלה</dd></div><div><dt>מדד הצלחה</dt><dd>הזדמנויות שהוצגו ללקוח</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>שירותים שכל לקוח קיבל</li><li>תעשייה</li><li>מטרות</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן משווה שירותים בין לקוחות באותה תעשייה.</li><li>מציע 2 או 3 הזדמנויות, כל אחת עם נימוק.</li><li>דיון בפגישת צוות; מה שעובר נכנס לתוכנית הלקוח.</li></ol></div></div></div></section><section class="slide chap" id="ch5" data-ch="5"><div class="cbg chbg" style="--bg:url(ch5.webp);--bgs:url(ch5-sm.webp);--bx:-10vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">5</span><h2>אסטרטגיה</h2><p class="lede">המוח זוכר את התמונה הגדולה</p><ol class="toc"><li><a href="#p5-1">תוכנית שנתית וסיכום שנה</a></li><li><a href="#p5-2">מעקב מתחרים</a></li><li><a href="#p5-3">מיצוב ומסרים ללקוח חדש</a></li></ol></div></div></section><section class="slide play" id="p5-1" data-ch="5">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">אסטרטגיה · 5.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>תוכנית שנתית וסיכום שנה</h3><p class="goal">סיכום השנה ותוכנית לשנה הבאה, שנבנים ממה שתועד לאורך השנה.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>נובמבר–דצמבר</dd></div><div><dt>תוצר</dt><dd>טיוטת מצגת + תוכנית</dd></div><div><dt>מי מאשר/ת</dt><dd>הנהלה</dd></div><div><dt>מדד הצלחה</dt><dd>זמן ההכנה</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>ארכיון תוצרים</li><li>יומן החלטות</li><li>מטרות השנה</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מסכם את השנה מול המטרות שהוגדרו.</li><li>מציע מבנה למצגת וכיווני תוכנית.</li><li>צוות האסטרטגיה מעבד ומשלים.</li><li>התוכנית המאושרת נשמרת כ״מטרות שנתיות״ ומזינה את לוח התוכן.</li></ol></div></div></div></section><section class="slide play" id="p5-2" data-ch="5">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">אסטרטגיה · 5.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>מעקב מתחרים</h3><p class="goal">תמונת מצב מתעדכנת על המתחרים של כל לקוח, עם מקורות.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>רבעוני, או לפני מהלך גדול</dd></div><div><dt>תוצר</dt><dd>עדכון מתחרים עם מקורות</dd></div><div><dt>מי מאשר/ת</dt><dd>אסטרטג/ית</dd></div><div><dt>מדד הצלחה</dt><dd>תובנות שהגיעו לפגישת לקוח</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>רשימת מתחרים מאושרת</li><li>ממצאים קודמים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>רשימת מתחרים מאושרת נשמרת בדף הלקוח.</li><li>הסוכן מחפש ברשת ומסכם מה השתנה מאז הפעם הקודמת, עם קישורים.</li><li>אסטרטג/ית מסמן/ת מה חשוב ללקוח.</li><li>הממצאים נשמרים עם תאריך.</li></ol></div></div></div></section><section class="slide play" id="p5-3" data-ch="5">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">אסטרטגיה · 5.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>מיצוב ומסרים ללקוח חדש</h3><p class="goal">טיוטת מיצוב שנבנית רק מחומרי הלקוח, לפי מתודולוגיית האסטרטגיה של OZ.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>באונבורדינג של לקוח</dd></div><div><dt>תוצר</dt><dd>טיוטת מיצוב + דף לקוח ראשון</dd></div><div><dt>מי מאשר/ת</dt><dd>אסטרטג/ית</dd></div><div><dt>מדד הצלחה</dt><dd>זמן מקיק-אוף עד מיצוב מאושר</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מתודולוגיית OZ</li><li>דוגמאות מלקוחות קודמים</li><li>חומרי הלקוח</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>אוספים את חומרי הלקוח ופותחים לו דף.</li><li>הסוכן ממלא את שלד האסטרטגיה רק מהחומרים, ומסמן פערים.</li><li>סדנה עם הלקוח על הטיוטה.</li><li>הגרסה המאושרת הופכת לבסיס של דף הלקוח.</li></ol></div></div></div></section><section class="slide chap" id="ch6" data-ch="6"><div class="cbg chbg" style="--bg:url(ch6.webp);--bgs:url(ch6-sm.webp);--bx:-24vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">6</span><h2>קליטה וידע פנימי</h2><p class="lede">מה שאחד יודע, כולם יודעים</p><ol class="toc"><li><a href="#p6-1">לומדת קליטה כללית</a></li><li><a href="#p6-2">לומדה לכל לקוח</a></li><li><a href="#p6-3">לומדות לפי תפקיד</a></li><li><a href="#p6-4">נהלים ותהליכים</a></li><li><a href="#p6-5">שאל את המוח</a></li></ol></div></div></section><section class="slide play" id="p6-1" data-ch="6">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קליטה וידע פנימי · 6.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>לומדת קליטה כללית</h3><p class="goal">עובד/ת חדש/ה מכיר/ה את OZ, השירותים, הכלים והתהליכים כבר בשבוע הראשון.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>מהיום הראשון בעבודה</dd></div><div><dt>תוצר</dt><dd>לומדה + שאלונים</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת ישיר/ה</dd></div><div><dt>מדד הצלחה</dt><dd>ימים עד עבודה עצמאית</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>מי אנחנו</li><li>שירותים</li><li>כלים</li><li>נהלים</li><li>אנשים ותפקידים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מחלקים לפרקים: OZ, לקוחות, כלים, תהליכים, אנשים.</li><li>הסוכן הופך כל פרק ליחידה קצרה עם שאלון.</li><li>יחידה ביום; שאלות מופנות ל״שאל את המוח״.</li><li>שאלה שלא נמצאה לה תשובה מעדכנת את המוח.</li></ol><div class="prompt"><div class="ph"><span>פרומפט לדוגמה</span><button type="button" class="cp">העתקה</button></div><p>הפוך את הפרק [שם הפרק] מהמוח השני ליחידת לימוד לעובד/ת חדש/ה: הסבר של עד 400 מילים, 3 דוגמאות מהעבודה שלנו ו-5 שאלות אמריקאיות עם תשובה ונימוק. רק ממה שכתוב במוח.</p></div></div></div></div></section><section class="slide play" id="p6-2" data-ch="6">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קליטה וידע פנימי · 6.2</span></header>
+<div class="pgrid"><div class="pmain"><h3>לומדה לכל לקוח</h3><p class="goal">רבע שעה להכיר לקוח לפני שמתחילים לעבוד עליו.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>לפני המשימה הראשונה על לקוח</dd></div><div><dt>תוצר</dt><dd>לומדת לקוח</dd></div><div><dt>מי מאשר/ת</dt><dd>מנהל/ת הלקוח</dd></div><div><dt>מדד הצלחה</dt><dd>הערות מותג בתוצר הראשון</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>כל דף הלקוח</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>הסוכן מייצר מדף הלקוח: מי הם, מה מוכרים, למי, איך מדברים, מה אסור, 3 תוצרים לדוגמה.</li><li>5 שאלות בסוף.</li><li>הלומדה מתעדכנת בכל פעם שדף הלקוח משתנה.</li></ol></div></div></div></section><section class="slide play" id="p6-3" data-ch="6">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קליטה וידע פנימי · 6.3</span></header>
+<div class="pgrid"><div class="pmain"><h3>לומדות לפי תפקיד</h3><p class="goal">מסלול לכל תפקיד: מעצב/ת, קופירייטר/ית, מנהל/ת לקוח, מפתח/ת.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בחודש הראשון</dd></div><div><dt>תוצר</dt><dd>מסלול לפי תפקיד</dd></div><div><dt>מי מאשר/ת</dt><dd>ראש הצוות</dd></div><div><dt>מדד הצלחה</dt><dd>משוב על משימת התרגול</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>כלים</li><li>תבניות</li><li>נהלים</li><li>ארכיון תוצרים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>לכל תפקיד: כלים, תהליכים, תבניות ומה נחשב ״עבודה טובה״.</li><li>דוגמאות אמיתיות מהארכיון.</li><li>משימת תרגול עם משוב.</li></ol></div></div></div></section><section class="slide play" id="p6-4" data-ch="6">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קליטה וידע פנימי · 6.4</span></header>
+<div class="pgrid"><div class="pmain"><h3>נהלים ותהליכים</h3><p class="goal">כל תהליך שחוזר מתועד פעם אחת: פרויקט אתר, מחולל חתימות, כרטיסי ביקור דיגיטליים, מסירה.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>בפעם הבאה שמבצעים את התהליך</dd></div><div><dt>תוצר</dt><dd>נוהל בתבנית קבועה</dd></div><div><dt>מי מאשר/ת</dt><dd>בעל/ת התהליך</dd></div><div><dt>מדד הצלחה</dt><dd>תהליכים מתועדים</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>הקלטות</li><li>תבניות</li><li>צ&#x27;קליסטים</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מי שמבצע/ת את התהליך מקליט/ה או כותב/ת אותו פעם אחת.</li><li>הסוכן הופך את זה לנוהל בתבנית קבועה.</li><li>בעל/ת התהליך מאשר/ת.</li><li>בדיקה פעם בחצי שנה.</li></ol></div></div></div></section><section class="slide play" id="p6-5" data-ch="6">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">קליטה וידע פנימי · 6.5</span></header>
+<div class="pgrid"><div class="pmain"><h3>שאל את המוח</h3><p class="goal">מקום אחד לשאול שאלות על לקוחות ותהליכים, וכל תשובה עם קישור למקור.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>כל יום</dd></div><div><dt>תוצר</dt><dd>תשובה עם מקור</dd></div><div><dt>מי מאשר/ת</dt><dd>—</dd></div><div><dt>מדד הצלחה</dt><dd>אחוז השאלות שנענו</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>כל המוח</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מחברים סוכן שקורא מהמוח.</li><li>כל תשובה מגיעה עם קישור לדף המקור.</li><li>שאלה בלי תשובה נרשמת ב״פערים״, ומישהו ממלא אותה.</li><li>סקירת פערים פעם בשבוע.</li></ol></div></div></div></section><section class="slide chap" id="ch7" data-ch="7"><div class="cbg chbg" style="--bg:url(ch7.webp);--bgs:url(ch7-sm.webp);--bx:-28vw" aria-hidden="true"></div>
+<div class="in"><div><span class="num" aria-hidden="true">7</span><h2>מוצר ללקוחות</h2><p class="lede">מה שעובד אצלנו, אפשר לתת ללקוח</p><ol class="toc"><li><a href="#p7-1">Agentic Brand Guidelines</a></li></ol></div></div></section><section class="slide play" id="p7-1" data-ch="7">
+<div class="in"><header class="ptop"><span class="brk" aria-hidden="true"></span><span class="crumb">מוצר ללקוחות · 7.1</span></header>
+<div class="pgrid"><div class="pmain"><h3>Agentic Brand Guidelines</h3><p class="goal">אורזים את מבנה דף הלקוח כשירות: מוח מותג שהסוכנים של הלקוח עצמו עובדים מולו.</p><dl class="meta"><div><dt>מתי מפעילים</dt><dd>אחרי שהמבנה עבד אצלנו על 3 עד 5 לקוחות</dd></div><div><dt>תוצר</dt><dd>שירות ארוז + פיילוט</dd></div><div><dt>מי מאשר/ת</dt><dd>הנהלה</dd></div><div><dt>מדד הצלחה</dt><dd>לקוח פיילוט ראשון</dd></div></dl>
+<h4>מה שולפים מהמוח</h4><ul class="chips"><li>תבנית דף הלקוח</li><li>פרומפטים שעבדו</li><li>נהלי עדכון</li></ul></div>
+<div class="pside"><h4>איך מניעים</h4><ol class="steps"><li>מייצבים את תבנית דף הלקוח אצלנו.</li><li>בוחרים לקוח לפיילוט.</li><li>מגדירים מה הלקוח מקבל: מבנה, תוכן, פרומפטים, עדכונים.</li><li>קובעים תמחור ותהליך תחזוקה.</li><li>כותבים case study מהפיילוט.</li></ol></div></div></div></section>
+
+<style>
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:10px}
+.road li{border-top:3px solid var(--lav);padding:18px 18px 0 0;position:relative}.road li:first-child{border-color:var(--green)}
+.road li::before{content:"";position:absolute;top:-9px;inset-inline-start:0;width:15px;height:15px;background:var(--green);border-radius:50%}
+.road b{display:block;color:var(--green);font-size:20px;margin-bottom:6px}.road span{color:var(--lilac);font-size:16px}
+.start .lede{color:var(--lilac)}.start h2{color:var(--green)}
+@media(max-width:860px){.road{grid-template-columns:minmax(0,1fr)}.road li{border-top:0;border-inline-start:3px solid var(--lav);padding:0 20px 22px}.road li::before{top:0;inset-inline-start:-9px}}
+</style>
+<section class="slide start dark" id="start"><div class="in"><div><h2>מתחילים מכאן</h2>
+<p class="lede">ארבעה שבועות כדי להוכיח שזה עובד, על שלושה לקוחות פיילוט, לפני שמרחיבים לכל הלקוחות.</p>
+<ol class="road"><li><b>שבוע 1</b><span>תבנית דף לקוח + 3 לקוחות פיילוט</span></li><li><b>שבוע 2</b><span>כתיבת תוכן ובדיקת מותג על הפיילוט</span></li><li><b>שבוע 3</b><span>הכנה לפגישה וסיכום פגישה</span></li><li><b>שבוע 4</b><span>לומדה לכל לקוח + ״שאל את המוח״</span></li></ol></div></div><span class="pn">38</span></section>
+
+<script>
+{
+const S=[...document.querySelectorAll('.slide')];
+S.forEach((s,i)=>{if(!s.querySelector('.pn')){const n=document.createElement('span');n.className='pn';n.textContent=String(i+1).padStart(2,'0');s.appendChild(n)}});
+const prog=document.getElementById('prog');const links=[...document.querySelectorAll('.side nav a')];const side=document.getElementById('side'),tog=document.getElementById('tog');tog.addEventListener('click',()=>{const o=side.classList.toggle('open');tog.setAttribute('aria-expanded',o);tog.textContent=o?'סגירה':'פרקים'});links.forEach(a=>a.addEventListener('click',()=>{side.classList.remove('open');tog.setAttribute('aria-expanded',false);tog.textContent='פרקים'}));
+const onScroll=()=>{const h=document.documentElement;prog.style.height=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const s=e.target;const key=s.dataset.ch?'#ch'+s.dataset.ch:'#'+s.id;
+links.forEach(a=>{const on=a.getAttribute('href')===key;a.classList.toggle('on',on);})}},{rootMargin:'-45% 0px -50% 0px'});
+S.forEach(s=>io.observe(s));
+const cur=()=>{let b=0;S.forEach((s,i)=>{if(s.getBoundingClientRect().top<=10)b=i});return b};
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;let d=0;
+if(['PageDown','ArrowDown',' '].includes(e.key))d=1;if(['PageUp','ArrowUp'].includes(e.key))d=-1;if(!d)return;
+const i=Math.min(S.length-1,Math.max(0,cur()+d));if(i===cur()&&d>0&&S[i].getBoundingClientRect().bottom>innerHeight+40)return;e.preventDefault();S[i].scrollIntoView()});
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t=b.closest('.prompt').querySelector('p').textContent;
+try{await navigator.clipboard.writeText(t);b.textContent='הועתק'}catch(err){const r=document.createRange();r.selectNodeContents(b.closest('.prompt').querySelector('p'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='סומן להעתקה'}
+setTimeout(()=>b.textContent='העתקה',1800)}));
+}
+</script>
+</body></html>
